@@ -150,18 +150,7 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="split"
       useInvertedBackground={true}
-      testimonials={[
-        {
-          id: "t1",          name: "Sarah Miller",          role: "Restaurant Owner",          testimonial: "Lithium Digital completely transformed our online ordering. We saw a 30% increase in local bookings within the first month.",          imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-african-woman-student-resting-relaxing-sitting-cafe-smiling-drinking-coffee_176420-12331.jpg"},
-        {
-          id: "t2",          name: "Michael Reed",          role: "Retail Manager",          testimonial: "Finally, a local team that actually gets the Florida market. Our SEO has never been stronger.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-man-white_1368-6366.jpg"},
-        {
-          id: "t3",          name: "Elena Gomez",          role: "Cafe Owner",          testimonial: "Professional, fast, and local. The website looks incredible and has truly elevated our brand.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-asian-woman-shows-thumbs-up-approves-likes-smth-good-stands-near-cafe-entrance-give-her_1258-199002.jpg"},
-        {
-          id: "t4",          name: "David Thompson",          role: "Service Professional",          testimonial: "The lead quality we get from our new site is night and day. Incredible ROI.",          imageSrc: "http://img.b2bpic.net/free-photo/american-african-black-beautiful-business_1303-1344.jpg"},
-        {
-          id: "t5",          name: "Anita Patel",          role: "Studio Owner",          testimonial: "Lithium Digital made the entire process so easy. A true local partner.",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-beautiful-asian-girl-barista-working-cafe-holding-cup-tea-giving-client-their-order_1258-199284.jpg"},
-      ]}
+      testimonials={[]}
       title="Trusted by Local Leaders"
       description="See why businesses across Florida trust Lithium Digital with their digital growth."
     />
