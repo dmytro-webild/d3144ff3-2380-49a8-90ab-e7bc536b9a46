@@ -91,7 +91,7 @@ export default function LandingPage() {
           title: "Client Satisfaction",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-shot-skyscrapers-streets-new-york-city_181624-6571.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-shot-skyscrapers-streets-new-york-city_181624-6571.jpg?_wi=1"
       imageAlt="Florida Business Strategy"
       mediaAnimation="slide-up"
     />
@@ -297,7 +297,7 @@ export default function LandingPage() {
       title="Frequently Asked Questions"
       description="Have questions about our process? We have answers."
       faqsAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-shot-skyscrapers-streets-new-york-city_181624-6571.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-shot-skyscrapers-streets-new-york-city_181624-6571.jpg?_wi=2"
       imageAlt="FAQ Background"
     />
   </div>
