@@ -79,11 +79,11 @@ export default function LandingPage() {
       description="We don't just build websites; we craft digital experiences that resonate with Florida customers. By combining regional market insights with modern development techniques, we ensure your business doesn't just compete—it leads."
       metrics={[
         {
-          value: "100+",
+          value: "20+",
           title: "Projects Launched",
         },
         {
-          value: "15+",
+          value: "2+",
           title: "Years Experience",
         },
         {
@@ -150,7 +150,7 @@ export default function LandingPage() {
         },
         {
           id: "m3",
-          value: "20min",
+          value: "2x ",
           title: "Faster Load Times",
           items: [
             "Performance",
@@ -172,7 +172,7 @@ export default function LandingPage() {
         {
           id: "p1",
           badge: "Starter",
-          price: "$1,500",
+          price: "$1,299",
           subtitle: "Perfect for new ventures",
           features: [
             "Custom Design",
@@ -189,7 +189,7 @@ export default function LandingPage() {
         {
           id: "p2",
           badge: "Pro",
-          price: "$3,000",
+          price: "$2,999",
           subtitle: "For growing businesses",
           features: [
             "Full Custom Design",
